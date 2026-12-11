@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BarberFlow | Agenda e site para barbearias</title>
+  <meta name="description" content="Crie a página da sua barbearia, organize profissionais e serviços e receba agendamentos online.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="BarberFlow, início">
+        <span class="pole" aria-hidden="true"></span>BarberFlow
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#sua-pagina">Sua página</a>
+        <button class="btn ghost" data-soon="Entrar">Entrar</button>
+        <button class="btn gold" data-soon="Criar conta">Criar conta</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>A agenda cheia começa na página certa.</h1>
+          <p class="lead">O BarberFlow dá à sua barbearia um site próprio, com serviços, equipe e horários. O cliente escolhe o profissional e agenda sozinho, a qualquer hora.</p>
+          <div class="actions">
+            <button class="btn gold big" data-soon="Criar conta">Criar minha barbearia</button>
+            <a class="btn ghost big" href="#como-funciona">Ver como funciona</a>
+          </div>
+        </div>
+        <div class="stripe" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="section" id="como-funciona">
+      <div class="wrap">
+        <h2>Do cadastro ao primeiro agendamento</h2>
+        <ol class="steps">
+          <li><h3>Cadastre a barbearia</h3><p>Crie sua conta e escolha o endereço público, como barberflow.vercel.app/b/sua-barbearia.</p></li>
+          <li><h3>Monte seu catálogo</h3><p>Adicione serviços com preço e duração, e cadastre cada profissional da equipe.</p></li>
+          <li><h3>Defina os horários</h3><p>Informe quando a barbearia abre e quando cada profissional atende.</p></li>
+          <li><h3>Divulgue o link</h3><p>Seus clientes escolhem serviço, profissional e horário livre, sem precisar chamar no WhatsApp.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section alt" id="recursos">
+      <div class="wrap">
+        <h2>Tudo da sua barbearia em um só lugar</h2>
+        <div class="grid">
+          <article><h3>Agendamento sem conflito</h3><p>Dois clientes nunca reservam o mesmo horário com o mesmo profissional.</p></article>
+          <article><h3>Painel de controle</h3><p>Veja os próximos atendimentos e altere serviços, equipe e horários pelo celular.</p></article>
+          <article><h3>Página com a sua cara</h3><p>Logotipo, banner, galeria de fotos, endereço e horário de funcionamento.</p></article>
+          <article><h3>Dados separados por barbearia</h3><p>Cada conta enxerga apenas as próprias informações, com isolamento feito no banco de dados.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sua-pagina">
+      <div class="wrap split">
+        <div>
+          <h2>O que o cliente encontra na sua página</h2>
+          <ul class="checks">
+            <li>Serviços e preços</li>
+            <li>Equipe de profissionais</li>
+            <li>Galeria de fotos</li>
+            <li>Endereço e mapa</li>
+            <li>Horários de funcionamento</li>
+            <li>Botão de agendar</li>
+          </ul>
+        </div>
+        <div class="cta-box">
+          <h3>Pronto para começar?</h3>
+          <p>O cadastro de barbearias será liberado nas próximas etapas do projeto.</p>
+          <button class="btn gold big" data-soon="Criar conta">Criar minha barbearia</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span class="brand"><span class="pole" aria-hidden="true"></span>BarberFlow</span>
+      <small>&copy; <span id="year"></span> BarberFlow. Todos os direitos reservados.</small>
+    </div>
+  </footer>
+
+  <dialog id="soon" aria-labelledby="soonTitle">
+    <h3 id="soonTitle">Em breve</h3>
+    <p id="soonText">Esta função será liberada na próxima etapa.</p>
+    <button class="btn gold" id="soonClose">Entendi</button>
+  </dialog>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
